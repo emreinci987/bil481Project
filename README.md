@@ -1,6 +1,3 @@
-# bil481Project
-bil481 project
-
 DailyBeat, kullanıcıların duygusal farkındalıklarını artırmayı ve ruh hallerine en uygun müzik eşleşmesini sağlamayı hedefleyen web tabanlı bir uygulamadır. Kullanıcılara anlık duygu durumları sorulur ve toplanan bu veriler işlenerek kullanıcının o anki modunu iyileştirecek veya destekleyecek kişiselleştirilmiş şarkı önerileri sunulur.
 
 
